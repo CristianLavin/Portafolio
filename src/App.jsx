@@ -24,7 +24,7 @@ function App() {
             <div className="flex items-center space-x-4">
               <div className="hidden md:flex space-x-8">
                 <a href="#about" className="text-gray-600 hover:text-indigo-600 transition-colors">{t.nav.about}</a>
-                <a href="#projects" className="text-gray-600 hover:text-indigo-600 transition-colors">{t.nav.projects}</a>  
+                <a href="#projects" className="text-gray-600 hover:text-indigo-600 transition-colors">{t.nav.projects}</a>
               </div>
               <button
                 onClick={toggleLang}
@@ -84,10 +84,25 @@ function App() {
             </p>
             <h3 className="text-xl font-bold text-gray-900 mb-4">{t.about.skills}</h3>
             <div className="flex flex-wrap gap-2">
-              {['JavaScript', 'React', 'Node.js', 'Python', 'SQL', 'Git', 'Tailwind CSS', 'Docker', 'HTML', 'CSS', 'PHP', 'MySQL', 'MongoDB', 'C', 'C++', 'C#', 'Firebase', 'SQLite',
-                'MariaDB', 'Express', 'JWT', 'CORS', 'LowDB', 'API REST', 'Next.js', 'Prisma', 'Django', 'Angular', 'TypeScript', 'Android', 'Apache', 'Paypal', 'Transbank',
-                'WordPress', 'Bootstrap', 'Ajax', 'Chart.js ', 'Axios', 'Cloudinary', 'Bcrypt.js ', 'NestJS', 'Multer', 'Winston', 'Helmet', 'Passport', 'Vue.js', 'PostgreSQL',
-                'XML', 'JSON', 'jQuery', 'Spring Boot', 'UI/UX', 'CI/CD', 'Visual Basic', 'Eclipse', 'Android Studio','Visual Studio Code','Trae', 'Oracle','Windows Server','Linux'
+              {[
+                'TypeScript',
+                'JavaScript',
+                'React',
+                'Next.js',
+                'Tailwind CSS',
+                'Node.js',
+                'NestJS',
+                'Express',
+                'Python',
+                'PHP',
+                'Prisma',
+                'JWT',
+                'PostgreSQL',
+                'MySQL',
+                'MongoDB',
+                'Docker',
+                'Git',
+                'Linux',
               ].map((skill) => (
                 <span key={skill} className="px-3 py-1 rounded-full bg-gray-100 text-gray-700 text-sm font-medium">
                   {skill}
