@@ -2,6 +2,7 @@ export const translations = {
   es: {
     nav: {
       about: "Sobre Mí",
+      demo: "Demo",
       projects: "Proyectos",
       contact: "Contacto",
     },
@@ -21,6 +22,19 @@ export const translations = {
       architecture: "Arquitectura",
       review: "Reseña",
     },
+    demo: {
+      eyebrow: "Demo del proyecto",
+      title: "Escaneo de seguridad web, sin bloquear la API",
+      description: "Plataforma SaaS para ejecutar análisis de seguridad de forma asíncrona. Los trabajos largos se procesan en segundo plano y sus hallazgos se normalizan para generar reportes en PDF.",
+      features: [
+        "Backend modular con NestJS y TypeScript",
+        "Procesamiento asíncrono con BullMQ y Redis",
+        "Análisis con Nmap, Nuclei y Trivy",
+        "Frontend con React y Vite",
+        "Entorno dockerizado con Docker Compose",
+      ],
+      videoTitle: "Demostración de la plataforma SaaS de escaneo de seguridad web",
+    },
     footer: {
       rights: "Todos los derechos reservados.",
     }
@@ -28,6 +42,7 @@ export const translations = {
   en: {
     nav: {
       about: "About Me",
+      demo: "Demo",
       projects: "Projects",
       contact: "Contact",
     },
@@ -46,6 +61,19 @@ export const translations = {
       title: "My Projects",
       architecture: "Architecture",
       review: "Review",
+    },
+    demo: {
+      eyebrow: "Project demo",
+      title: "Web security scanning, without blocking the API",
+      description: "A SaaS platform for running security analyses asynchronously. Long-running jobs are processed in the background, and findings are normalized to generate PDF reports.",
+      features: [
+        "Modular backend with NestJS and TypeScript",
+        "Asynchronous processing with BullMQ and Redis",
+        "Scanning with Nmap, Nuclei, and Trivy",
+        "React and Vite frontend",
+        "Docker Compose environment",
+      ],
+      videoTitle: "Demo of the web security scanning SaaS platform",
     },
     footer: {
       rights: "All rights reserved.",

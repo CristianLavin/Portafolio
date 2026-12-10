@@ -24,6 +24,7 @@ function App() {
             <div className="flex items-center space-x-4">
               <div className="hidden md:flex space-x-8">
                 <a href="#about" className="text-gray-600 hover:text-indigo-600 transition-colors">{t.nav.about}</a>
+                <a href="#demo" className="text-gray-600 hover:text-indigo-600 transition-colors">{t.nav.demo}</a>
                 <a href="#projects" className="text-gray-600 hover:text-indigo-600 transition-colors">{t.nav.projects}</a>
               </div>
               <button
@@ -108,6 +109,45 @@ function App() {
                   {skill}
                 </span>
               ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Project Demo Section */}
+      <section id="demo" className="py-20 bg-gray-900 text-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <p className="text-sm font-semibold uppercase tracking-widest text-indigo-300 mb-3">
+                {t.demo.eyebrow}
+              </p>
+              <h2 className="text-3xl sm:text-4xl font-extrabold mb-6">
+                {t.demo.title}
+              </h2>
+              <p className="text-gray-300 text-lg leading-relaxed mb-8">
+                {t.demo.description}
+              </p>
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                {t.demo.features.map((feature) => (
+                  <li key={feature} className="flex items-start text-gray-200 text-sm">
+                    <span className="text-indigo-300 mr-2" aria-hidden="true">✓</span>
+                    {feature}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div className="overflow-hidden rounded-2xl bg-black shadow-2xl ring-1 ring-white/10">
+              <div className="aspect-video">
+                <iframe
+                  className="w-full h-full"
+                  src="https://www.youtube-nocookie.com/embed/BAPQRO8vtCU"
+                  title={t.demo.videoTitle}
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  allowFullScreen
+                />
+              </div>
             </div>
           </div>
         </div>
